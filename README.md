@@ -8,7 +8,7 @@ You can use it to find answers in our documentation, explore API endpoints, writ
 
 ## Connecting To Our MCP Server
 
-Add a remote MCP server to your AI agent or tool using the connection settings below:
+Add a remote MCP server to your AI agent or tool using the following connection settings:
 
 - **Server URL:** `https://developers.rentcast.io/mcp`
 - **Transport:** Streamable HTTP
@@ -19,7 +19,7 @@ Send your API key in the `X-Api-Key` header when configuring the connection. Suc
 
 ### Configuration Example
 
-For clients that use the `mcpServers` format, such as Cursor and JetBrains, the configuration looks like this:
+For clients that use the `mcpServers` format, such as Cursor and JetBrains IDEs, the configuration will look like this:
 
 ```json
 {
@@ -36,7 +36,7 @@ For clients that use the `mcpServers` format, such as Cursor and JetBrains, the 
 
 Replace `YOUR_API_KEY` with your RentCast API key, or omit the `headers` object if you only need documentation access. Store your key in your tool's private settings or credential manager and keep it out of source control.
 
-Note that exact configuration formats may vary by client. Our [MCP setup guide](https://developers.rentcast.io/reference/ai-tools#mcp-server) includes instructions and examples for Cursor, VS Code, Claude Code, and other tools.
+Note that exact configuration formats may vary by client. Our [MCP setup guide](https://developers.rentcast.io/reference/ai-tools#mcp-server) includes instructions and examples for Cursor, VS Code, Claude Code, JetBrains, and other tools.
 
 ## Example Prompts
 
