@@ -19,7 +19,7 @@ Send your API key in the `X-Api-Key` header when configuring the connection. Suc
 
 ### Configuration Example
 
-For clients that use the `mcpServers` format, such as Cursor and JetBrains IDEs, the configuration will look like this:
+For clients that use the `mcpServers` format, such as VS Code and JetBrains IDEs, the configuration will look like this:
 
 ```json
 {
@@ -36,7 +36,7 @@ For clients that use the `mcpServers` format, such as Cursor and JetBrains IDEs,
 
 Replace `YOUR_API_KEY` with your RentCast API key, or omit the `headers` object if you only need documentation access. Store your key in your tool's private settings or credential manager and keep it out of source control.
 
-Note that exact configuration formats may vary by client. Our [MCP setup guide](https://developers.rentcast.io/reference/ai-tools#mcp-server) includes instructions and examples for Cursor, VS Code, Claude Code, JetBrains, and other tools.
+Note that exact configuration formats may vary by client. Our [MCP setup guide](https://developers.rentcast.io/reference/ai-tools#mcp-server) includes instructions and examples for ChatGPT, Claude, VS Code, JetBrains, and other tools.
 
 ## Example Prompts
 
