@@ -19,7 +19,7 @@ Send your API key in the `X-Api-Key` header when configuring the connection. Suc
 
 ### Configuration Example
 
-For clients that use the `mcpServers` format, such as VS Code and JetBrains IDEs, the configuration will look like this:
+For clients that use the `mcpServers` configuration format, such as VS Code and JetBrains IDEs, the configuration will look like this:
 
 ```json
 {
